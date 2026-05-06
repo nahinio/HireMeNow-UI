@@ -1,0 +1,355 @@
+{
+    "skills": [
+        {
+            "id": "s1",
+            "name": "React.js Mastery",
+            "description": "Component lifecycle, Hooks, and State Management.",
+            "questions": [
+                {
+                    "id": 1,
+                    "text": "Which hook is used to handle side effects in React?",
+                    "options": [
+                        "useState",
+                        "useEffect",
+                        "useContext",
+                        "useReducer"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 2,
+                    "text": "What is the correct way to pass data from parent to child?",
+                    "options": [
+                        "Via State",
+                        "Via Props",
+                        "Via Ref",
+                        "Via Hooks"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 3,
+                    "text": "What does JSX stand for?",
+                    "options": [
+                        "JavaScript XML",
+                        "Java Syntax Extension",
+                        "JSON XML",
+                        "JavaScript X-platform"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "id": 4,
+                    "text": "Which command is used to create a new React app?",
+                    "options": [
+                        "npm create-react-app",
+                        "npx create-react-app",
+                        "react-new app",
+                        "npm install react"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 5,
+                    "text": "Virtual DOM improves performance by...",
+                    "options": [
+                        "Refreshing the whole page",
+                        "Updating only changed nodes",
+                        "Directly manipulating the browser DOM",
+                        "Using heavy CSS"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 6,
+                    "text": "What is the purpose of 'key' prop in lists?",
+                    "options": [
+                        "To style elements",
+                        "To identify unique elements for efficient re-rendering",
+                        "To sort the list",
+                        "To bind data"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 7,
+                    "text": "In a class component, which method is called after the first render?",
+                    "options": [
+                        "componentWillMount",
+                        "componentDidMount",
+                        "render",
+                        "constructor"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 8,
+                    "text": "How do you define a constant state in a functional component?",
+                    "options": [
+                        "this.state",
+                        "useState()",
+                        "useEffect()",
+                        "const state = {}"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 9,
+                    "text": "React follows a...",
+                    "options": [
+                        "One-way data binding",
+                        "Two-way data binding",
+                        "No data binding",
+                        "Circular data binding"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "id": 10,
+                    "text": "What is 'Lifting State Up'?",
+                    "options": [
+                        "Moving state to a child",
+                        "Moving state to the closest common ancestor",
+                        "Removing state from the app",
+                        "Using Redux"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "s2",
+            "name": "UI/UX Design & Principles",
+            "description": "Visual hierarchy, typography, and user-centric flows.",
+            "questions": [
+                {
+                    "id": 1,
+                    "text": "What does the 'F' pattern refer to?",
+                    "options": [
+                        "Fashion in design",
+                        "The way users read web content",
+                        "Font families",
+                        "Flexbox layouts"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 2,
+                    "text": "Which color contrast ratio is minimum for WCAG AA readability?",
+                    "options": [
+                        "2:1",
+                        "4.5:1",
+                        "10:1",
+                        "1:1"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 3,
+                    "text": "What is a 'Bento Grid' layout?",
+                    "options": [
+                        "A circular menu",
+                        "A grid of varied rectangular boxes",
+                        "A single column list",
+                        "A 3D layout"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 4,
+                    "text": "In design, what is 'Affordance'?",
+                    "options": [
+                        "Visual clue to how an object is used",
+                        "The cost of the software",
+                        "Loading speed",
+                        "The font weight"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "id": 5,
+                    "text": "What is 'White Space'?",
+                    "options": [
+                        "Empty space between elements",
+                        "An error in the UI",
+                        "A white background",
+                        "Low quality images"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "id": 6,
+                    "text": "Which tool is standard for high-fidelity prototyping?",
+                    "options": [
+                        "Photoshop",
+                        "Figma",
+                        "Word",
+                        "Notepad++"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 7,
+                    "text": "What is the primary goal of UX?",
+                    "options": [
+                        "Making it pretty",
+                        "User satisfaction and usability",
+                        "Adding more features",
+                        "Increasing font size"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 8,
+                    "text": "What is a 'Wireframe'?",
+                    "options": [
+                        "The final coded product",
+                        "A low-fidelity blueprint of a UI",
+                        "A hardware component",
+                        "A colorful poster"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 9,
+                    "text": "What does 'Hierarchy' help with?",
+                    "options": [
+                        "Making all text look same",
+                        "Guiding the user's eye to important info",
+                        "Adding more colors",
+                        "Increasing page load"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 10,
+                    "text": "What is 'Neo-Brutalism' characterized by?",
+                    "options": [
+                        "Soft shadows and pastels",
+                        "High contrast, bold outlines, and raw aesthetics",
+                        "Minimalist white space",
+                        "Glassmorphism"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "s3",
+            "name": "Python & Algorithms",
+            "description": "Data structures, complexity, and logical problem solving.",
+            "questions": [
+                {
+                    "id": 1,
+                    "text": "What is the time complexity of searching in a balanced BST?",
+                    "options": [
+                        "O(n)",
+                        "O(log n)",
+                        "O(1)",
+                        "O(n^2)"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 2,
+                    "text": "Which data structure uses LIFO?",
+                    "options": [
+                        "Queue",
+                        "Stack",
+                        "Linked List",
+                        "Array"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 3,
+                    "text": "How do you start a list in Python?",
+                    "options": [
+                        "( )",
+                        "{ }",
+                        "[ ]",
+                        "< >"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "id": 4,
+                    "text": "What is a 'Dictionary' in Python?",
+                    "options": [
+                        "A sorted list",
+                        "A set of key-value pairs",
+                        "A text file",
+                        "A mathematical function"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 5,
+                    "text": "What does PEP 8 represent?",
+                    "options": [
+                        "A Python compiler",
+                        "Python enhancement proposal for style guide",
+                        "A version of Python",
+                        "A library name"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 6,
+                    "text": "What is 'List Comprehension'?",
+                    "options": [
+                        "A way to explain lists",
+                        "A concise way to create lists",
+                        "A memory management tool",
+                        "A sorting algorithm"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 7,
+                    "text": "Which of these is immutable?",
+                    "options": [
+                        "List",
+                        "Tuple",
+                        "Dictionary",
+                        "Set"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 8,
+                    "text": "What is the result of 3 // 2 in Python 3?",
+                    "options": [
+                        "1.5",
+                        "1",
+                        "2",
+                        "0"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "id": 9,
+                    "text": "Which algorithm is used to find the shortest path in a weighted graph?",
+                    "options": [
+                        "BFS",
+                        "DFS",
+                        "Dijkstra's",
+                        "Bubble Sort"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "id": 10,
+                    "text": "What is DSU?",
+                    "options": [
+                        "Data System Unit",
+                        "Disjoint Set Union",
+                        "Direct Search Utility",
+                        "Dynamic Storage Union"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

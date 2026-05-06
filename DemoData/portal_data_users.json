@@ -1,0 +1,148 @@
+{
+    "users": [
+        {
+            "id": "u1",
+            "name": "Zahan Chowdhury",
+            "role": "freelancer",
+            "email": "zahan.dev@example.com",
+            "bio": "Full-stack developer focused on React and Node.js. Competitive programmer.",
+            "profile_image": "https://i.pravatar.cc/150?u=u1",
+            "links": {
+                "github": "github.com/zahan",
+                "linkedin": "linkedin.com/in/zahan"
+            },
+            "skills_passed": [
+                {
+                    "skill_id": "s1",
+                    "score": 90,
+                    "date": "2026-03-01"
+                },
+                {
+                    "skill_id": "s3",
+                    "score": 85,
+                    "date": "2026-03-03"
+                }
+            ],
+            "reviews": [
+                {
+                    "from_name": "Arif Rahman",
+                    "rating": 5,
+                    "text": "Delivered the VS Code extension ahead of schedule."
+                }
+            ],
+            "password": "12345678"
+        },
+        {
+            "id": "u6",
+            "name": "Tahmid Islam",
+            "role": "freelancer",
+            "email": "tahmid.algo@example.com",
+            "bio": "Algorithm specialist with a focus on DSU and Shortest Path logic.",
+            "profile_image": "https://i.pravatar.cc/150?u=u6",
+            "links": {
+                "github": "github.com/tahmid"
+            },
+            "skills_passed": [
+                {
+                    "skill_id": "s3",
+                    "score": 95,
+                    "date": "2026-04-10"
+                }
+            ],
+            "reviews": [],
+            "password": "12345678"
+        },
+        {
+            "id": "u7",
+            "name": "Raisa Ahmed",
+            "role": "freelancer",
+            "email": "raisa.ux@example.com",
+            "bio": "UI/UX Designer specializing in bento grid layouts and Neo-Brutalism.",
+            "profile_image": "https://i.pravatar.cc/150?u=u7",
+            "links": {
+                "behance": "behance.net/raisa"
+            },
+            "skills_passed": [
+                {
+                    "skill_id": "s2",
+                    "score": 92,
+                    "date": "2026-04-12"
+                }
+            ],
+            "reviews": [],
+            "password": "12345678"
+        },
+        {
+            "id": "u8",
+            "name": "Nabil Hasan",
+            "role": "freelancer",
+            "email": "nabil.react@example.com",
+            "bio": "React enthusiast focused on clean, humanized code and component optimization.",
+            "profile_image": "https://i.pravatar.cc/150?u=u8",
+            "links": {
+                "github": "github.com/nabil"
+            },
+            "skills_passed": [
+                {
+                    "skill_id": "s1",
+                    "score": 88,
+                    "date": "2026-04-15"
+                }
+            ],
+            "reviews": [],
+            "password": "12345678"
+        },
+        {
+            "id": "u9",
+            "name": "InnoAiVerse",
+            "role": "client",
+            "email": "founder@innoaiverse.com",
+            "company": "InnoAiVerse",
+            "rating": 5.0,
+            "password": "12345678"
+        },
+        {
+            "id": "u10",
+            "name": "Shornolota Platform",
+            "role": "client",
+            "email": "biz@shornolota.bd",
+            "company": "Shornolota",
+            "rating": 4.8,
+            "password": "12345678"
+        },
+        {
+            "id": "u11",
+            "name": "MapSOS Foundation",
+            "role": "client",
+            "email": "ops@mapsos.org",
+            "company": "MapSOS",
+            "rating": 4.9,
+            "password": "12345678"
+        },
+        {
+            "id": "u12",
+            "name": "EduSync Bangladesh",
+            "role": "client",
+            "email": "support@edusync.bd",
+            "company": "EduSync",
+            "rating": 4.5,
+            "password": "12345678"
+        },
+        {
+            "id": "u13",
+            "name": "CreativeHub",
+            "role": "client",
+            "email": "hello@creativehub.com",
+            "company": "CreativeHub",
+            "rating": 4.7,
+            "password": "12345678"
+        },
+        {
+            "id": "u5",
+            "name": "Super Admin",
+            "role": "admin",
+            "email": "admin@portal.io",
+            "password": "12345678"
+        }
+    ]
+}

@@ -1,0 +1,114 @@
+{
+    "jobs": [
+        {
+            "id": "j4",
+            "client_id": "u10",
+            "title": "Shornolota Marketplace Frontend",
+            "description": "Develop the React-based frontend for a micro-entrepreneur marketplace. Must use high-contrast UI.",
+            "required_skill_id": "s1",
+            "budget": "$1200",
+            "status": "active",
+            "posted_on": "2026-05-01",
+            "applicants": []
+        },
+        {
+            "id": "j5",
+            "client_id": "u9",
+            "title": "InnoAiVerse Brand Identity",
+            "description": "Create a Neo-Brutalism style visual identity and Landing Page design (UI/UX).",
+            "required_skill_id": "s2",
+            "budget": "$800",
+            "status": "active",
+            "posted_on": "2026-05-02",
+            "applicants": []
+        },
+        {
+            "id": "j6",
+            "client_id": "u11",
+            "title": "Offline Emergency Routing Logic",
+            "description": "Optimize Python scripts for finding shortest paths in disaster zones with disconnected networks.",
+            "required_skill_id": "s3",
+            "budget": "$1000",
+            "status": "active",
+            "posted_on": "2026-05-03",
+            "applicants": []
+        },
+        {
+            "id": "j7",
+            "client_id": "u12",
+            "title": "React Dashboard for Student Tracking",
+            "description": "Build a clean, bento-grid styled dashboard for tracking student academic progress.",
+            "required_skill_id": "s1",
+            "budget": "$1400",
+            "status": "active",
+            "posted_on": "2026-05-04",
+            "applicants": []
+        },
+        {
+            "id": "j8",
+            "client_id": "u13",
+            "title": "Mobile App UI Design (Neo-Brutalism)",
+            "description": "Designing high-fidelity screens for a social connectivity app focusing on accessibility and raw aesthetics.",
+            "required_skill_id": "s2",
+            "budget": "$600",
+            "status": "active",
+            "posted_on": "2026-05-04",
+            "applicants": []
+        },
+        {
+            "id": "j9",
+            "client_id": "u11",
+            "title": "MapSOS DSU Implementation",
+            "description": "Implement a robust Disjoint Set Union (DSU) logic for real-time resource grouping in the MapSOS platform.",
+            "required_skill_id": "s3",
+            "budget": "$900",
+            "status": "active",
+            "posted_on": "2026-05-05",
+            "applicants": []
+        },
+        {
+            "id": "j10",
+            "client_id": "u9",
+            "title": "Custom React Component Library",
+            "description": "Develop a humanized, reusable component library specifically for InnoAiVerse AI products.",
+            "required_skill_id": "s1",
+            "budget": "$2000",
+            "status": "active",
+            "posted_on": "2026-05-05",
+            "applicants": []
+        },
+        {
+            "id": "j11",
+            "client_id": "u12",
+            "title": "Interactive Quiz UI Design",
+            "description": "Design a 10-question quiz interface that is engaging and accessible for high school students.",
+            "required_skill_id": "s2",
+            "budget": "$500",
+            "status": "active",
+            "posted_on": "2026-05-06",
+            "applicants": []
+        },
+        {
+            "id": "j12",
+            "client_id": "u10",
+            "title": "Pricing Logic Optimizer (Python)",
+            "description": "Develop a Python backend script to dynamically calculate marketplace fees for micro-entrepreneurs.",
+            "required_skill_id": "s3",
+            "budget": "$750",
+            "status": "active",
+            "posted_on": "2026-05-06",
+            "applicants": []
+        },
+        {
+            "id": "j13",
+            "client_id": "u13",
+            "title": "React-based Real-time Chat Panel",
+            "description": "Integrate a real-time messaging panel into an existing dashboard using React and WebSockets.",
+            "required_skill_id": "s1",
+            "budget": "$1100",
+            "status": "active",
+            "posted_on": "2026-05-06",
+            "applicants": []
+        }
+    ]
+}
